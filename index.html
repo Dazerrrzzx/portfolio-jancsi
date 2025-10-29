@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jancsi Myron P. Artienda — Portfolio</title>
+  <meta name="description" content="Portfolio of Jancsi Myron P. Artienda — BSIT graduate, programmer (Java, C#, Python, Unity)"/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/profile.jpg" alt="Jancsi Myron P. Artienda" class="avatar" id="avatar"/>
+        <div class="brand-text">
+          <h1>Jancsi Myron P. Artienda</h1>
+          <p class="muted">BSIT • Programmer • AR & Fullstack Dev</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="assets/Artienda-Jancsi-Myron-P-CV-2023-2.pdf" download>Download CV</a>
+      </nav>
+
+      <button id="menu-btn" class="menu-btn" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero container">
+      <div class="hero-left">
+        <h2>Hello — I'm Jancsi</h2>
+        <p class="lead">
+          A <strong>BSIT graduate</strong> from STI College Caloocan and a 21-year-old programmer.
+          I work with <em>Java, C#, Python, SQL, MongoDB, Unity</em>, and build AR-enabled applications.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="#contact" class="btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="card stats">
+          <div><strong>Age</strong><span>21</span></div>
+          <div><strong>Degree</strong><span>BSIT</span></div>
+          <div><strong>Location</strong><span>Manila, PH</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section">
+      <h3>About</h3>
+      <p>
+        Recent BS in Information Technology graduate from <strong>STI College Caloocan</strong>,
+        experienced in AR projects and full-stack development. I built an AR-based Furniture System for my capstone (designed in Figma, implemented with Unity, Firebase).
+      </p>
+    </section>
+
+    <section id="skills" class="container section">
+      <h3>Skills</h3>
+      <ul class="skills-grid">
+        <li>Java</li>
+        <li>C#</li>
+        <li>Python</li>
+        <li>SQL / SQLite</li>
+        <li>MongoDB</li>
+        <li>Unity</li>
+        <li>Flutter</li>
+        <li>Firebase</li>
+        <li>Figma</li>
+        <li>Blender</li>
+        <li>WordPress</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="container section">
+      <h3>Projects</h3>
+
+      <article class="project">
+        <h4>AR-based Furniture System</h4>
+        <p>Capstone project: increased pre-sales customer satisfaction by 14% and reduced decision-making time by 12% (client feedback). Implemented in Unity; UI/ux in Figma; backend on Firebase. </p>
+        <p class="tag">Technologies: Unity • Firebase • Figma</p>
+      </article>
+
+      <article class="project">
+        <h4>Buy Now, Pay Later Application</h4>
+        <p>BNPL demo with SQL backend and Visual Studio UI to demonstrate transaction processing.</p>
+        <p class="tag">Technologies: SQL • C#</p>
+      </article>
+    </section>
+
+    <section id="certificates" class="container section">
+      <h3>Certificates</h3>
+      <p>Click any certificate to open it in a new tab (or download).</p>
+
+      <div class="cert-gallery" id="certGallery">
+        <!-- Example certificate items. Replace src/href with your actual files in assets/certs/ -->
+        <div class="cert-item">
+          <a href="assets/certs/certificate_Java_Fundamentals.pdf" target="_blank" rel="noopener">
+            <img src="assets/certs/cert1.png" alt="Certificate 1">
+            <div class="cert-title">Certificate 1</div>
+          </a>
+        </div>
+
+        <div class="cert-item">
+          <a href="assets/certs/certificate_System_Administration.pdf" target="_blank" rel="noopener">
+            <img src="assets/certs/cert2.png" alt="Certificate 2">
+            <div class="cert-title">Certificate 2</div>
+          </a>
+        </div>
+
+        <div class="cert-item">
+          <a href="assets/certs/S2SAcademy-achievement-certificate.pdf" target="_blank" rel="noopener">
+            <img src="assets/certs/cert3.png" alt="Certificate 3">
+            <div class="cert-title">Certificate 3</div>
+          </a>
+        </div>
+
+        <!-- Add more certificate items as needed -->
+      </div>
+    </section>
+
+    <section id="contact" class="container section contact-section">
+      <h3>Contact</h3>
+      <p class="muted">Feel free to email or call — you can also download my CV.</p>
+
+      <div class="contact-cards">
+        <div class="contact-card">
+          <strong>Email</strong>
+          <a href="mailto:Artiendamyron@gmail.com">Artiendamyron@gmail.com</a>
+        </div>
+        <div class="contact-card">
+          <strong>Phone</strong>
+          <a href="tel:+639454417594">+63 945-441-7594</a>
+        </div>
+        <div class="contact-card">
+          <strong>Location</strong>
+          <span>Manila, Philippines</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Jancsi Myron P. Artienda • Built for submission</small>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
